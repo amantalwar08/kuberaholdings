@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.40
+pyyaml>=6.0
+scikit-learn>=1.4
+ib-insync>=0.9.86
+alpaca-trade-api>=3.0

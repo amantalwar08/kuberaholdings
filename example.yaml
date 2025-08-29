@@ -1,0 +1,14 @@
+# Example configuration (optional if you prefer CLI flags)
+tickers: [SPY]
+start: 2015-01-01
+end: 2025-08-01
+interval: 1d
+strategy: sma_crossover
+params:
+  fast: 20
+  slow: 100
+commission_bps: 1.0
+slippage_bps: 1.0
+risk_per_trade: 0.01
+allow_short: false
+capital: 100000
